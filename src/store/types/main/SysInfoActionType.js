@@ -1,0 +1,1 @@
+export const getServerInfo = 'GET_SERVER_INFO';

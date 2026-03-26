@@ -1,0 +1,11 @@
+export const showLoadProgress = 'SHOW_LOAD_PROGRESS';
+export const setCaptchaId = 'SET_CAPTCHA_ID';
+export const setCaptchaImage = 'SET_CAPTCHA_IMAGE';
+export const setCurrentUser = 'SET_CURRENT_USER';
+export const setCurrentUserAvatar = 'SET_CURRENT_USER_AVATAR';
+export const setCurrentUserMenu = 'SET_CURRENT_USER_MENU';
+export const setAllPath = 'SET_SYSTEM_ALL_PATH';
+export const setToggleDarkMode = 'SET_TOGGLE_DARK_MODE';
+export const setProfileUserId = 'SET_PROFILE_USER_ID';
+export const setBizInfoId = 'SET_BIZ_INFO_ID';
+export const setPosInfoId = 'SET_POS_INFO_ID';
